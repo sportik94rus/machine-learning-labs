@@ -1,0 +1,16 @@
+                       precision    recall  f1-score   support
+
+    Alouatta palliata     0.9259    1.0000    0.9615        25
+   Erythrocebus patas     0.9630    1.0000    0.9811        26
+       Cacajao calvus     1.0000    0.9630    0.9811        27
+       Macaca fuscata     0.9375    1.0000    0.9677        30
+     Cebuella pygmaea     0.9630    1.0000    0.9811        26
+      Cebus capucinus     1.0000    0.9259    0.9615        27
+      Mico argentatus     0.9630    1.0000    0.9811        26
+     Saimiri sciureus     0.9630    0.9286    0.9455        28
+      Aotus nigriceps     1.0000    0.9259    0.9615        27
+Trachypithecus johnii     1.0000    0.9615    0.9804        26
+
+             accuracy                         0.9701       268
+            macro avg     0.9715    0.9705    0.9703       268
+         weighted avg     0.9714    0.9701    0.9701       268

@@ -1,0 +1,94 @@
+{
+  "rows": 891,
+  "sex": {
+    "male": 577,
+    "female": 314
+  },
+  "classes": {
+    "1": 216,
+    "2": 184,
+    "3": 491
+  },
+  "class_sex": [
+    {
+      "Pclass": 1,
+      "female": 94,
+      "male": 122
+    },
+    {
+      "Pclass": 2,
+      "female": 76,
+      "male": 108
+    },
+    {
+      "Pclass": 3,
+      "female": 144,
+      "male": 347
+    }
+  ],
+  "fare_median": 14.4542,
+  "fare_std": 49.6934285971809,
+  "age_survived": {
+    "0": 30.62617924528302,
+    "1": 28.343689655172415
+  },
+  "survival_sex": {
+    "female": 74.20382165605095,
+    "male": 18.890814558058924
+  },
+  "survival_young": 40.625,
+  "survival_old": 22.727272727272727,
+  "top_names": {
+    "William": 35,
+    "John": 25,
+    "George": 14,
+    "Charles": 13,
+    "Thomas": 13
+  },
+  "age_class_sex": [
+    {
+      "Pclass": 1,
+      "Sex": "female",
+      "Age": 34.61176470588235
+    },
+    {
+      "Pclass": 1,
+      "Sex": "male",
+      "Age": 41.28138613861386
+    },
+    {
+      "Pclass": 2,
+      "Sex": "female",
+      "Age": 28.722972972972972
+    },
+    {
+      "Pclass": 2,
+      "Sex": "male",
+      "Age": 30.74070707070707
+    },
+    {
+      "Pclass": 3,
+      "Sex": "female",
+      "Age": 21.75
+    },
+    {
+      "Pclass": 3,
+      "Sex": "male",
+      "Age": 26.507588932806325
+    }
+  ],
+  "missing": {
+    "Survived": 0,
+    "Pclass": 0,
+    "Name": 0,
+    "Sex": 0,
+    "Age": 177,
+    "SibSp": 0,
+    "Parch": 0,
+    "Ticket": 0,
+    "Fare": 0,
+    "Cabin": 687,
+    "Embarked": 2,
+    "Age_category": 177
+  }
+}

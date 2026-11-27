@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.kaggle.com/api/v1/datasets/download/slothkong/10-monkey-species",
+  "archive_images": 1369,
+  "usable_images": 1267,
+  "exact_duplicates_removed": 102,
+  "prepared_size": 224,
+  "model_input_size": 160,
+  "split_sizes": {
+    "train": 801,
+    "test": 268,
+    "val": 198
+  },
+  "seed": 42,
+  "duplicate_check": "SHA256 prepared JPEG; near duplicates not checked"
+}

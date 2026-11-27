@@ -1,0 +1,174 @@
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/mobilenet_v2/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_160_no_top.h5
+
+[1m      0/9406464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 0s/step
+[1m  49152/9406464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m17s[0m 2us/step
+[1m  81920/9406464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m20s[0m 2us/step
+[1m 196608/9406464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m11s[0m 1us/step
+[1m 294912/9406464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m9s[0m 1us/step 
+[1m 458752/9406464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m6s[0m 1us/step
+[1m 778240/9406464[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m4s[0m 1us/step
+[1m1081344/9406464[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m3s[0m 0us/step
+[1m1163264/9406464[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m5s[0m 1us/step
+[1m1179648/9406464[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m7s[0m 1us/step
+[1m1359872/9406464[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m8s[0m 1us/step
+[1m1474560/9406464[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m8s[0m 1us/step
+[1m1638400/9406464[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m8s[0m 1us/step
+[1m2097152/9406464[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m6s[0m 1us/step
+[1m2252800/9406464[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m6s[0m 1us/step
+[1m2301952/9406464[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m6s[0m 1us/step
+[1m2416640/9406464[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m5s[0m 1us/step
+[1m2498560/9406464[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m5s[0m 1us/step
+[1m2613248/9406464[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m5s[0m 1us/step
+[1m2793472/9406464[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m5s[0m 1us/step
+[1m3006464/9406464[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m4s[0m 1us/step
+[1m3284992/9406464[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m4s[0m 1us/step
+[1m3530752/9406464[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m4s[0m 1us/step
+[1m3874816/9406464[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m3s[0m 1us/step
+[1m4087808/9406464[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m3s[0m 1us/step
+[1m4218880/9406464[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m3s[0m 1us/step
+[1m4358144/9406464[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m3s[0m 1us/step
+[1m4521984/9406464[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m2s[0m 1us/step
+[1m4702208/9406464[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m2s[0m 1us/step
+[1m4931584/9406464[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m2s[0m 1us/step
+[1m5177344/9406464[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m2s[0m 1us/step
+[1m5455872/9406464[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m2s[0m 1us/step
+[1m5750784/9406464[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 1us/step
+[1m6062080/9406464[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 0us/step
+[1m6569984/9406464[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m1s[0m 0us/step
+[1m7110656/9406464[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 0us/step
+[1m7684096/9406464[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 0us/step
+[1m8273920/9406464[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 0us/step
+[1m8798208/9406464[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step
+[1m8962048/9406464[0m [32m━━━━━━━━━━━━━━━━━━━[0m[37m━[0m [1m0s[0m 0us/step
+[1m9406464/9406464[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 0us/step
+Epoch 1/10
+26/26 - 12s - 461ms/step - accuracy: 0.4582 - loss: 1.6934 - val_accuracy: 0.8737 - val_loss: 0.6475
+Epoch 2/10
+26/26 - 4s - 138ms/step - accuracy: 0.8801 - loss: 0.5241 - val_accuracy: 0.9596 - val_loss: 0.2876
+Epoch 3/10
+26/26 - 4s - 137ms/step - accuracy: 0.9288 - loss: 0.2975 - val_accuracy: 0.9798 - val_loss: 0.2062
+Epoch 4/10
+26/26 - 4s - 136ms/step - accuracy: 0.9613 - loss: 0.2090 - val_accuracy: 0.9747 - val_loss: 0.1688
+Epoch 5/10
+26/26 - 4s - 137ms/step - accuracy: 0.9638 - loss: 0.1671 - val_accuracy: 0.9798 - val_loss: 0.1439
+Epoch 6/10
+26/26 - 4s - 138ms/step - accuracy: 0.9813 - loss: 0.1287 - val_accuracy: 0.9747 - val_loss: 0.1315
+Epoch 7/10
+26/26 - 4s - 141ms/step - accuracy: 0.9738 - loss: 0.1177 - val_accuracy: 0.9646 - val_loss: 0.1170
+Epoch 8/10
+26/26 - 4s - 136ms/step - accuracy: 0.9863 - loss: 0.0886 - val_accuracy: 0.9798 - val_loss: 0.1071
+Epoch 9/10
+26/26 - 4s - 135ms/step - accuracy: 0.9913 - loss: 0.0828 - val_accuracy: 0.9798 - val_loss: 0.1053
+Epoch 10/10
+26/26 - 4s - 135ms/step - accuracy: 0.9900 - loss: 0.0731 - val_accuracy: 0.9798 - val_loss: 0.0932
+Epoch 1/8
+26/26 - 4s - 157ms/step - accuracy: 0.9850 - loss: 0.0603 - val_accuracy: 0.9798 - val_loss: 0.0809
+Epoch 2/8
+26/26 - 4s - 138ms/step - accuracy: 0.9938 - loss: 0.0426 - val_accuracy: 0.9646 - val_loss: 0.0860
+Epoch 3/8
+26/26 - 4s - 141ms/step - accuracy: 0.9950 - loss: 0.0301 - val_accuracy: 0.9697 - val_loss: 0.0684
+Epoch 4/8
+26/26 - 4s - 144ms/step - accuracy: 0.9913 - loss: 0.0311 - val_accuracy: 0.9697 - val_loss: 0.0669
+Epoch 5/8
+26/26 - 4s - 139ms/step - accuracy: 0.9975 - loss: 0.0235 - val_accuracy: 0.9747 - val_loss: 0.0681
+Epoch 6/8
+26/26 - 4s - 135ms/step - accuracy: 0.9975 - loss: 0.0204 - val_accuracy: 0.9697 - val_loss: 0.0636
+Epoch 7/8
+26/26 - 4s - 140ms/step - accuracy: 0.9963 - loss: 0.0191 - val_accuracy: 0.9697 - val_loss: 0.0664
+Epoch 8/8
+26/26 - 4s - 147ms/step - accuracy: 0.9988 - loss: 0.0154 - val_accuracy: 0.9697 - val_loss: 0.0692
+{
+  "keras_version": "3.15.1",
+  "torch_version": "2.11.0+cu128",
+  "device": "cuda:0",
+  "cuda_available": true,
+  "input_shape": [
+    160,
+    160,
+    3
+  ],
+  "backbone": "MobileNetV2 ImageNet",
+  "classes": [
+    [
+      "n0",
+      "Alouatta palliata",
+      "Плащеносный ревун"
+    ],
+    [
+      "n1",
+      "Erythrocebus patas",
+      "Патас"
+    ],
+    [
+      "n2",
+      "Cacajao calvus",
+      "Лысый уакари"
+    ],
+    [
+      "n3",
+      "Macaca fuscata",
+      "Японский макак"
+    ],
+    [
+      "n4",
+      "Cebuella pygmaea",
+      "Карликовая игрунка"
+    ],
+    [
+      "n5",
+      "Cebus capucinus",
+      "Белолицый капуцин"
+    ],
+    [
+      "n6",
+      "Mico argentatus",
+      "Серебристая игрунка"
+    ],
+    [
+      "n7",
+      "Saimiri sciureus",
+      "Обыкновенная саймири"
+    ],
+    [
+      "n8",
+      "Aotus nigriceps",
+      "Черноголовая ночная обезьяна"
+    ],
+    [
+      "n9",
+      "Trachypithecus johnii",
+      "Нилгирийский лангур"
+    ]
+  ],
+  "head": {
+    "epochs_completed": 10,
+    "max_epochs": 10,
+    "learning_rate": 0.001,
+    "seconds": 45.01758470002096,
+    "trainable_parameters": 12810,
+    "validation": {
+      "accuracy": 0.9797979593276978,
+      "loss": 0.09319903701543808
+    },
+    "best_epoch": 10
+  },
+  "finetuned": {
+    "epochs_completed": 8,
+    "max_epochs": 8,
+    "learning_rate": 1e-05,
+    "seconds": 31.08813559997361,
+    "trainable_parameters": 1523530,
+    "validation": {
+      "accuracy": 0.9696969985961914,
+      "loss": 0.06357257813215256
+    },
+    "best_epoch": 6
+  },
+  "selected_stage": "finetuned",
+  "frozen_backbone_unchanged": true,
+  "finetuned_backbone_changed": true,
+  "unfrozen_last_layers": 30,
+  "batchnorm_frozen": true,
+  "batch_size": 32,
+  "seed": 42
+}

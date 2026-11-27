@@ -1,0 +1,21 @@
+Общее распределение Pclass:
+Pclass
+1    216
+2    184
+3    491
+Name: count, dtype: int64
+
+Распределение Pclass по полу:
+Sex     Pclass
+female  1          94
+        2          76
+        3         144
+male    1         122
+        2         108
+        3         347
+dtype: int64
+
+Всего во 2-м классе:
+184
+Young (<30): 40.6%
+Old  (>60): 22.7%

@@ -1,0 +1,35 @@
+[
+  {
+    "model": "Perceptron",
+    "selected": {
+      "eta0": 0.001,
+      "alpha": 0.1,
+      "train": 0.9226190476190477,
+      "val": 0.8809523809523809,
+      "iterations": 17,
+      "convergence_warning": false
+    },
+    "final_train_size": 210,
+    "final_train_accuracy": 0.8761904761904762,
+    "test_accuracy": 0.8447619047619047,
+    "test_correct": 1774,
+    "final_convergence_warning": false
+  },
+  {
+    "model": "MLPClassifier",
+    "selected": {
+      "solver": "sgd",
+      "learning_rate_init": 0.001,
+      "alpha": 0.0001,
+      "train": 0.9523809523809523,
+      "val": 0.9047619047619048,
+      "iterations": 1757,
+      "convergence_warning": false
+    },
+    "final_train_size": 210,
+    "final_train_accuracy": 0.9476190476190476,
+    "test_accuracy": 0.9071428571428571,
+    "test_correct": 1905,
+    "final_convergence_warning": false
+  }
+]

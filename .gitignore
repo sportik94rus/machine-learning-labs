@@ -1,0 +1,18 @@
+# Local environments and generated caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+keras_cache/
+results/cache/
+lab3/YearPredictionMSD*
+lab5/results/X_scaled.npy
+lab4/results/scaled.npz
+lab4/results/split.npz
+lab6/data/download.zip
+lab6/results/reload_check.keras
+# Preparation materials stay local
+*Подготовка*
+*Теория*
+*простыми_словами*
+Примеры_*/

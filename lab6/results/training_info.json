@@ -1,0 +1,95 @@
+{
+  "keras_version": "3.15.1",
+  "torch_version": "2.11.0+cu128",
+  "device": "cuda:0",
+  "cuda_available": true,
+  "input_shape": [
+    160,
+    160,
+    3
+  ],
+  "backbone": "MobileNetV2 ImageNet",
+  "classes": [
+    [
+      "n0",
+      "Alouatta palliata",
+      "Плащеносный ревун"
+    ],
+    [
+      "n1",
+      "Erythrocebus patas",
+      "Патас"
+    ],
+    [
+      "n2",
+      "Cacajao calvus",
+      "Лысый уакари"
+    ],
+    [
+      "n3",
+      "Macaca fuscata",
+      "Японский макак"
+    ],
+    [
+      "n4",
+      "Cebuella pygmaea",
+      "Карликовая игрунка"
+    ],
+    [
+      "n5",
+      "Cebus capucinus",
+      "Белолицый капуцин"
+    ],
+    [
+      "n6",
+      "Mico argentatus",
+      "Серебристая игрунка"
+    ],
+    [
+      "n7",
+      "Saimiri sciureus",
+      "Обыкновенная саймири"
+    ],
+    [
+      "n8",
+      "Aotus nigriceps",
+      "Черноголовая ночная обезьяна"
+    ],
+    [
+      "n9",
+      "Trachypithecus johnii",
+      "Нилгирийский лангур"
+    ]
+  ],
+  "head": {
+    "epochs_completed": 10,
+    "max_epochs": 10,
+    "learning_rate": 0.001,
+    "seconds": 45.01758470002096,
+    "trainable_parameters": 12810,
+    "validation": {
+      "accuracy": 0.9797979593276978,
+      "loss": 0.09319903701543808
+    },
+    "best_epoch": 10
+  },
+  "finetuned": {
+    "epochs_completed": 8,
+    "max_epochs": 8,
+    "learning_rate": 1e-05,
+    "seconds": 31.08813559997361,
+    "trainable_parameters": 1523530,
+    "validation": {
+      "accuracy": 0.9696969985961914,
+      "loss": 0.06357257813215256
+    },
+    "best_epoch": 6
+  },
+  "selected_stage": "finetuned",
+  "frozen_backbone_unchanged": true,
+  "finetuned_backbone_changed": true,
+  "unfrozen_last_layers": 30,
+  "batchnorm_frozen": true,
+  "batch_size": 32,
+  "seed": 42
+}

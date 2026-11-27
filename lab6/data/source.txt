@@ -1,0 +1,5 @@
+10 Monkey Species by slothkong
+https://www.kaggle.com/datasets/slothkong/10-monkey-species
+Prepared RGB copies: 224x224, JPEG quality=95.
+Source archive SHA256: 6f789a16b68edb3675f310107e516fe9d72652df2063bd1df9c5bf2d257f59c7
+Split manifest: split.csv; only listed images are used.
