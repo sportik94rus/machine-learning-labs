@@ -113,5 +113,3 @@ python -m venv .venv
 - [YearPredictionMSD — UCI](https://archive.ics.uci.edu/dataset/203/yearpredictionmsd).
 - [10 Monkey Species — Kaggle, slothkong](https://www.kaggle.com/datasets/slothkong/10-monkey-species). Источник и преобразования указаны в lab6/data/source.txt и results/data_info.json. Фотографии и сторонние материалы сохраняют права исходных авторов.
 - Учебный блокнот лабораторной 1: Yury Kashnitsky, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Не распространяйте его как собственный оригинальный материал.
-
-Единая лицензия на все сторонние данные и учебный блокнот здесь не устанавливается. Отчёты описывают фактически выполненные эксперименты; сохранённые joblib/Keras-файлы следует загружать только из доверенного источника.
